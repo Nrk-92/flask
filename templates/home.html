@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+<h1>¡Nueva Misión Disponible!</h1>
+    <p class="quest-description">"Saludos, viajero. La Alianza (o la Horda) necesita registrar a sus nuevos campeones en la base de datos de Azeroth. ¿Deseas inscribirte?"</p>
+    
+    <h2>Objetivo: Registrar Héroe</h2>
+    
+    <form action="/usuarios" method="POST">
+        <div class="input-group">
+            <label for="nombre">Nombre del Personaje:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: Arthas, Thrall..." required>
+        </div>
+
+        <div class="input-group">
+            <label for="email">Cuervo Mensajero (Email):</label>
+            <input type="email" id="email" name="email" placeholder="ejemplo@azeroth.com" required>
+        </div>
+
+        <button type="submit" class="wow-button">¡ACEPTAR MISIÓN!</button>
+    </form>
+</section>
+
+{% endblock %}
